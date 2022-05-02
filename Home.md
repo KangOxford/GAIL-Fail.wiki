@@ -82,3 +82,6 @@ for t in range(0, FLAGS.GAIL.total_timesteps, FLAGS.TRPO.rollout_samples*FLAGS.G
             iter=t, **train_info
         ))
 ```
+* NN architecture
+<img width="508" alt="Snipaste_2022-05-02_00-40-40" src="https://user-images.githubusercontent.com/37290277/166171089-1295badf-0532-4f60-af5a-875c7fc710fc.png">
+
